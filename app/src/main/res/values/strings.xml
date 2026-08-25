@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Network Player</string>
+    <string name="hint_url">Paste a video URL (http, https, .m3u8, .mp4…)</string>
+    <string name="btn_play">Play</string>
+    <string name="btn_browse">Browse local file</string>
+</resources>
